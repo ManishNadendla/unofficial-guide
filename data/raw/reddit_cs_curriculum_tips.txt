@@ -1,0 +1,53 @@
+Reddit r/StateUniversity — Thread: "CS curriculum tips from someone who just graduated — what I'd do differently"
+Posted by u/CS_2024_Grad | 1,104 upvotes | 211 comments
+
+ORIGINAL POST:
+Just graduated. Wanted to share what I wish someone had told me as a freshman. This is focused on CS specifically.
+
+COURSE ORDER MATTERS MORE THAN PEOPLE ADMIT
+The officially recommended sequence is CS 101 → CS 201 → CS 301 → CS 401 and electives. In practice, students who follow this sequence without gaps do significantly better. The common mistake is taking a semester off from CS classes to "catch up" on gen-eds, then coming back and finding you've forgotten data structures fundamentals before algorithms.
+
+If you have to space things out, take a systems or programming elective (CS 250 or CS 350) in the gap semesters rather than completely stepping away from CS coursework.
+
+CS 301 BEFORE OR AFTER CS 350?
+The official curriculum says 301 first, but students who take 350 (Systems Programming) first say 301 is significantly easier afterward. The reason: 350 trains you to think about what code actually does at the hardware level, which makes algorithm analysis more intuitive. If you have scheduling flexibility, consider 350 before 301 even if it's not required.
+
+THE ELECTIVE LANDSCAPE
+Best-reviewed electives by upperclassmen:
+- CS 420 (Machine Learning): High demand, theory-heavy. Prereq: Linear Algebra and CS 201. Students without strong linear algebra background struggle significantly.
+- CS 440 (Compilers): Low enrollment but consistently excellent teaching. Prof. Kim is outstanding. Students who take it say it changed how they think about programming.
+- CS 460 (Distributed Systems): Project-heavy (3 large projects in 14 weeks). Most directly relevant to industry jobs at tech companies. Prof. Lee has industry experience and connects students with his network.
+- CS 470 (Computer Graphics): Not widely recommended unless you specifically want games/visualization. Fun but doesn't help much with most CS careers.
+
+WHAT COMPANIES ACTUALLY CARE ABOUT
+Based on internship and job interviews: Leetcode-style algorithm problems dominate phone screens. Data structures (CS 201 content) and algorithms (CS 301 content) are tested in every FAANG-adjacent interview. CS 401 OS concepts appear less frequently in interviews but are important for system design rounds.
+
+One underrated signal: project work. Recruiters at the October career fair consistently mentioned that students with 2–3 substantial personal projects (on GitHub, deployed somewhere, with clear READMEs) got callbacks at higher rates than students with equivalent grades but no portfolio.
+
+---
+
+TOP COMMENTS:
+
+u/LinearAlgebra_Warning (445 upvotes):
+For CS 420 Machine Learning — DO NOT skip the linear algebra prereq. I took CS 420 without it and spent the first 4 weeks completely lost. The professor assumes you know eigenvectors, matrix multiplication, and dot products at speed. The department lists it as a "recommended" prereq, not required — that's misleading. Treat it as required.
+
+u/CapstonePartnerAdvice (312 upvotes):
+For CS 490 Capstone: find your partner before the semester starts. The CS Discord has a #capstone-partner-search channel. Students paired in week 1 have to take whatever the professor assigns, and random pairings are hit or miss. I was lucky with my assigned partner but I've seen others have terrible experiences.
+
+u/GradeGrubbing (267 upvotes):
+Grade distributions for core courses based on posted grade data:
+CS 101 (Mitchell): avg 3.4 GPA
+CS 201 (Rodriguez): avg 2.9 GPA  
+CS 301 (Chen): avg 3.1 GPA
+CS 401 (Davis): avg 2.7 GPA
+CS 401 has the lowest average in the required sequence. Take it seriously from day one.
+
+u/InternshipTiming (234 upvotes):
+Apply for internships in September and October of your sophomore year for the following summer. This sounds absurdly early but FAANG-adjacent companies close applications in November for the following summer. If you wait until January, you're competing for spots at companies that started recruiting late. The CS career coordinator Maria Gomez runs a session on this every late September — her calendar is on the CS department page.
+
+u/HiddenCSResources (198 upvotes):
+Things the CS department offers that aren't widely advertised:
+1. Free GitHub Pro for declared CS majors (request through student portal under "CS Department Resources")
+2. CS peer advisors walk-in hours in Tech Hub basement (Mon–Fri 11am–1pm) — faster than official advising
+3. Friday afternoon TA problem sessions for CS 301 (ask Chen's TAs directly)
+4. Weekly "decompress" sessions for CS students, Wednesdays 7pm in Tech Hub lounge

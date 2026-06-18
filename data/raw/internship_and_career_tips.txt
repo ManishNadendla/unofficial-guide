@@ -1,0 +1,63 @@
+CS Internship and Career Tips — State University Student Compilation
+Sourced from r/StateUniversity, CS Discord, and informal student interviews (2023–2024)
+
+INTERNSHIP TIMELINE: THE REAL SCHEDULE
+
+What the career center says: Apply in spring for summer internships.
+What actually works: Apply in September–October of the FALL semester for the following summer.
+
+The disconnect is significant. FAANG-adjacent companies (Google, Meta, Amazon, Microsoft, Apple, and companies of similar size) open applications in August and close them in October or November. If you apply in January, you are competing for the remaining spots — which are fewer and at later-stage companies.
+
+Small companies and startups hire on a rolling basis through spring. But if your goal is a large tech company, the fall application window is non-negotiable.
+
+Recommended sophomore fall to-do list:
+1. Polish resume by late September (attend WiC workshop or see Maria Gomez)
+2. Have 1–2 projects on GitHub with clear READMEs
+3. Start Leetcode practice — aim for 3–5 medium problems per week
+4. Apply to 20–30 companies in October
+5. Follow up with any companies where you have alumni connections
+
+WHAT INTERVIEWERS ACTUALLY CARE ABOUT
+
+Based on post-interview reports from State University CS students (2022–2024):
+
+Technical phone screens: Almost universally Leetcode-style algorithm problems. Topics: arrays, strings, hash maps (CS 201 level), tree traversal, graph search, dynamic programming basics. The problems are medium difficulty on average. Students who've done 50+ Leetcode mediums feel prepared; students who haven't feel blindsided.
+
+System design rounds (for more senior internships or return offer interviews): Appear less frequently for first internships but are common for SWE roles in larger companies. CS 401 (Operating Systems) and CS 460 (Distributed Systems) content is directly relevant here.
+
+Behavioral rounds: The STAR method (Situation, Task, Action, Result) is the expected format. Most students are underprepared for behavioral rounds because they focus entirely on technical prep. Interviewers consistently mention that candidates who give specific, structured stories get better assessments than those who give vague answers.
+
+NETWORKING THAT ACTUALLY WORKS
+
+Cold LinkedIn messages to strangers: low success rate. Messages to State University alumni in CS: much higher success rate because there's a shared context. 
+
+The CS department career page has a list of alumni mentors who have opted in to being contacted. Maria Gomez (cs-careers@stateuniversity.edu) can also make warm introductions to company contacts. Several students have gotten referrals through her network — a referral at many companies dramatically increases the chance of getting an interview.
+
+The October CS Career Fair on campus: bring 20 physical copies of your resume even though it seems old-fashioned. Many recruiters still take them. Have a 30-second introduction rehearsed. Ask the recruiters what they look for — they'll tell you.
+
+BUILDING A PORTFOLIO
+
+Recruiters consistently mention that students with 2–3 substantial GitHub projects get more callbacks than students with equivalent GPA but no portfolio. The projects don't have to be original — reimplementations of classic algorithms, small web apps, or course-adjacent projects count.
+
+What makes a project portfolio-worthy:
+- It's on GitHub with a clear README explaining what it does and how to run it
+- It has at least some documentation
+- You can describe it in 60 seconds
+- It demonstrates at least one concept relevant to the job
+
+Projects that aren't portfolio-worthy: homework solutions (academic integrity issues), empty repos, and repos with a README that says only "This is my CS 201 project."
+
+SALARY EXPECTATIONS (2024, APPROXIMATE)
+
+Software engineering internships from State University CS:
+- Large tech / FAANG-adjacent: $45–$55/hour
+- Mid-size tech companies: $30–$40/hour  
+- Startups: $20–$35/hour (highly variable)
+- Local companies / non-tech industry: $18–$28/hour
+
+Full-time starting salaries for State University CS graduates (2023–2024 survey, n=67):
+- Large tech / FAANG-adjacent: $140–$180k total compensation
+- Mid-size tech: $100–$130k
+- Other industries: $70–$100k
+
+Note: Total compensation includes base salary, signing bonus, and stock grants. Base salary alone is lower. Ask explicitly about total compensation, not just base.

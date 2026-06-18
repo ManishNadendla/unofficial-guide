@@ -1,0 +1,51 @@
+State University Freshman Survival Guide — Student-Authored Edition
+Written collaboratively by CS upperclassmen, Spring 2024
+Posted to the CS Discord and department subreddit
+
+THE FIRST WEEK: WHAT ACTUALLY MATTERS
+
+Orientation is mandatory and mostly forgettable, with two important exceptions: the session where you set up your university email (get there early — the WiFi in Alumni Hall crashes when 200 people try to connect simultaneously) and the academic integrity training (it generates a certificate you need to upload to Canvas for some courses — don't lose it).
+
+The ID card office line on Monday of the first week is 60–90 minutes. Go Tuesday afternoon or any morning after Wednesday — the line drops to 15 minutes by mid-week. Your ID is your meal card and your building access card, so get it day one or two.
+
+Register for a bike locker on day one of orientation if you're bringing a bike. There are 60 lockers total for 3,000+ students. They go within the first week.
+
+ACADEMICS: THE REAL TALK
+
+Everyone says "college is different from high school" without saying how. Here's how:
+
+No one will remind you of due dates. Canvas shows them but no one emails you. Set your own reminders the day the syllabus is published.
+
+Attendance in large lectures isn't taken, but professors notice who attends consistently. More importantly: exams test material covered in lecture differently than the same material in the textbook. Slides don't capture everything. If you're going to skip class, record it or get someone's notes.
+
+Office hours are the most underused resource in any university. Students who go to office hours regularly have higher grades not because professors give them answers, but because they understand the material better and the professor knows their name (which helps on borderline grades). Go during the first two weeks when there's no line.
+
+The first exam in every CS course is typically easier than subsequent ones. It's designed to assess baseline knowledge. Don't use a good first exam score as evidence that a course will stay easy. It won't.
+
+HOUSING FIRST-YEAR NOTES
+
+Freshmen are assigned housing — no lottery. Your assignment comes in late July. You can email housing@stateuniversity.edu to request a specific hall but requests are not guaranteed.
+
+If you get assigned East Campus cluster: it's the farthest from academic buildings. The CS building is 18 min on foot or 2 bus stops. The dining hall there (East Hall Dining) is the weakest on campus. The campus shuttle stops at East Campus, which helps, but check the schedule.
+
+Roommate conflicts: the most common issues are sleep schedules and cleaning. Have the conversation about both in the first week, before resentment builds. If you can't resolve it, Housing has a mediation process — use it early before things escalate.
+
+MONEY AND FINANCES
+
+The university sends financial aid disbursements 10 days before the semester starts. If your disbursement covers your remaining balance, you'll see a "credit" in your student account which is then direct-deposited. This process takes up to 7 business days. Don't plan a large purchase for the first week expecting that money to have arrived.
+
+Textbooks: check the course page on Canvas before buying anything. Many professors don't actually use the assigned textbook, or use a free PDF version. For CS courses, the required textbooks for 101 and 201 are available through the library course reserves system — free digital access for 2 hours at a time, which is usually enough to do an assignment.
+
+CAMPUS RESOURCES FEW PEOPLE USE
+
+Writing Center (Student Union room 110): Free tutoring for any written assignment. 30-minute sessions, book online. The tutors have seen every assignment in every course and know what professors want.
+
+STEM tutoring center (Tech Hub ground floor): Free drop-in tutoring for CS 101, 201, and most math courses. Available Monday–Thursday 2pm–8pm. Students who go twice a week consistently outperform those who don't.
+
+Mental health: Counseling Services is in the Health Center building. The wait for a regular appointment is 2–4 weeks, but same-day crisis appointments are available for acute needs. You can also call their after-hours line anytime.
+
+SOCIAL LIFE WITHOUT BURNING OUT
+
+The CS department Discord is not a substitute for in-person social life, but it is the single best professional network you'll build in college. Join it. Contribute. Help other students with their questions.
+
+The best clubs for CS students: Competitive Programming Club (meets Tuesday evenings, all skill levels), Women in Computing (events most Thursdays, open to all), and Hack Club (project-based, no meetings required — just show up for hackathons). All are free to join.

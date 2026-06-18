@@ -1,0 +1,28 @@
+Professor James Rodriguez — CS 201: Data Structures
+Source: Rate My Professors aggregated student reviews, State University
+
+Rating: 3.6/5 | 61 reviews
+
+REVIEW 1 (Spring 2024):
+Rodriguez is brilliant but his lectures are hard to follow if you haven't done the reading first. He writes proofs on the board without much explanation and expects you to fill in gaps. Once you get used to his style, the material makes sense, but the first four weeks feel like drinking from a firehose. The textbook (CLRS) is actually useful in this class — unlike most CS courses where you never open it.
+
+REVIEW 2 (Fall 2023):
+The hardest part of CS 201 with Rodriguez is the lab component. Labs are partner-based and graded on both correctness and a live demo where he or a TA asks you to explain your code. If you can't explain it, you lose points even if it works perfectly. This seems unfair but actually prepares you really well for technical interviews.
+
+REVIEW 3 (Spring 2023):
+His exams are genuinely hard. The midterm has a portion where you trace through code by hand and determine the output — not just write code, but read it. The final has a design question worth 30 points where you have to propose a data structure solution to a novel problem you've never seen. Partial credit is generous but you need to show your reasoning, not just a final answer.
+
+REVIEW 4 (Fall 2023):
+Office hours with Rodriguez are some of the best in the department. He doesn't just answer your question — he asks you questions until you answer your own question. Frustrating in the moment, but effective. He books up fast though, especially before exams. Go during week 2 when no one else is there to establish a relationship.
+
+REVIEW 5 (Spring 2024):
+His grading scale: 90-100 = A, 80-89 = B, 70-79 = C, below 70 = D/F. The class average on exams is usually in the mid-60s, but he curves. The curve applies to the final grade, not individual exams — so don't panic after the midterm if you got a 58. He has given full-letter-grade curves in past semesters. Check the course Piazza for historical data.
+
+REVIEW 6 (Fall 2022):
+Rodriguez assigns weekly reading quizzes that seem low-stakes (5 points each) but add up to 15% of your grade. Students who don't do the readings consistently perform worse on exams because Rodriguez tests understanding of why an algorithm works, not just how to code it. His favorite question type: "Why does this approach work for this problem but not for [different problem]?"
+
+TIPS FROM STUDENTS:
+- Form a study group for lab demos. Practice explaining your code out loud before demo day.
+- The runtime analysis section (Big-O) trips up almost everyone. Spend extra time on it in weeks 3–5.
+- Go to office hours before the midterm even if you feel fine — the midterm design question style is hard to grasp from homework alone.
+- Past exams are posted in the course portal under Resources. Rodriguez reuses question formats (not questions) across years.

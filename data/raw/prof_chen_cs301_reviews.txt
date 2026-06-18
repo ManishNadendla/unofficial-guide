@@ -1,0 +1,31 @@
+Professor Linda Chen — CS 301: Algorithms
+Source: Rate My Professors aggregated student reviews, State University
+
+Rating: 4.5/5 | 38 reviews
+
+REVIEW 1 (Spring 2024):
+Chen is probably the most organized professor in the CS department. Every lecture has a printed one-page handout with key definitions, pseudocode, and the day's learning objectives. She posts slides 24 hours before class, annotated with what she'll emphasize. Her exams feel like natural extensions of the homework if you genuinely engaged with the material — not busywork, but deep thinking.
+
+REVIEW 2 (Fall 2023):
+The exam format in CS 301 with Chen: Midterm is 50% proof-based, 50% algorithm design. Final is cumulative with heavy emphasis on dynamic programming and graph algorithms. She gives a formula sheet for recurrence relations but nothing else. The hardest part is the open-ended design question on the final — worth 40 points. Practice her posted exam problems because her style is consistent.
+
+REVIEW 3 (Spring 2023):
+Chen's homework has a 48-hour extension policy — you can email her before the deadline for a no-questions-asked two-day extension once per semester. She's transparent about this in the syllabus but most students don't notice. The homework problems are challenging but the solutions are released a week after submission, and her solution writeups are the best teaching tools in the class.
+
+REVIEW 4 (Fall 2022):
+She doesn't use zyBooks or an online homework system — everything is submitted on paper or as a PDF. Handwritten proofs are accepted and sometimes preferred; she says they encourage clarity of thought over copying code. Graded homework comes back within 10 days with written comments.
+
+REVIEW 5 (Spring 2024):
+Chen's sections fill in under 4 minutes during registration because her reputation precedes her. If you miss the registration window, email her directly — she keeps a waitlist and has historically expanded the class by 5–10 students for motivated students who reach out before the add/drop deadline. Mention in your email that you've already started the first reading.
+
+REVIEW 6 (Fall 2023):
+The class uses CLRS (Introduction to Algorithms) but Chen supplements with her own typed lecture notes which are more accessible. Her notes are posted on the course page and are genuinely better than the textbook for exam prep. She covers greedy algorithms, dynamic programming, graph algorithms (BFS/DFS, Dijkstra, Bellman-Ford), and NP-completeness. The NP section is covered quickly — don't neglect it, it appears on the final every year.
+
+REVIEW 7 (Spring 2024):
+Her TAs run problem sessions on Friday afternoons that are unofficial but invaluable — they work through past exam problems and give hints. Chen herself doesn't attend but she approves the sessions. Not listed on the official schedule, so ask the TAs directly or check the CS Discord.
+
+TIPS FROM STUDENTS:
+- Dynamic programming is 40% of the final. Start practicing DP problems in week 8, not week 13.
+- Use her solution writeups as models for how to format your own proof-based homework answers.
+- The one extension policy is a lifesaver during midterm week — save it for then.
+- Ask TAs about the Friday problem sessions; they don't advertise them widely.

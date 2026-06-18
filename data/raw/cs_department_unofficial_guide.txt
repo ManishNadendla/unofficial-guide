@@ -1,0 +1,44 @@
+The Unofficial CS Department Survival Guide — State University
+Maintained by CS upperclassmen, last updated Spring 2024
+Shared on the CS Discord server and department subreddit
+
+ADVISING AND COURSE PLANNING
+
+The official advisor is technically available for 8-hour blocks per week, but the wait time during add/drop is 2–3 weeks for an appointment. Students who want real academic advice go to the CS peer advisors (undergraduate volunteers) whose office is in the Tech Hub basement. They keep walk-in hours Monday–Friday 11am–1pm and have seen every possible curriculum situation. They can't officially approve anything but they can tell you what will work and what won't before you go to the official advisor.
+
+For major declaration: you need a 3.0 GPA in CS 101 and CS 201 to declare the CS major officially. Transfer credits from community college do count for these prerequisites but must be pre-approved by the registrar. Many students don't know this and delay their declaration unnecessarily. The department FAQ on the official website hasn't been updated since 2021 — ask the peer advisors instead.
+
+COURSE REGISTRATION STRATEGY
+
+The most competitive courses to get into (ranked by how fast they fill):
+1. CS 301 with Prof. Chen — fills in under 4 minutes, every semester
+2. CS 490 (Senior Capstone) — limited seats, priority given by major declaration date
+3. CS 350 (Systems Programming) — prerequisite for CS 401, often waitlisted
+4. CS 420 (Machine Learning) — popular elective, fills fast but gets repeat offerings
+
+If you're waitlisted for Chen's CS 301: Email her personally with a short note. She has historically expanded her roster by 5–10 students for motivated students who email before the first class. Show up on day one of class even if you're waitlisted — students who don't show lose their waitlist spot.
+
+CS 490 CAPSTONE NOTES:
+The capstone requires a project partner. Partners are formed during week 1 of the semester, not before. Students who show up without a partner in mind usually get assigned by the professor, and forced assignments are hit or miss. Ask around in the Discord before the semester starts to find partner matches.
+
+INTERNSHIP AND CAREER RESOURCES
+
+The CS department career fair is in mid-October and mid-February — different companies attend each fair. The October fair skews toward larger tech companies (FAANG-adjacent). The February fair has more startups and local employers. Students who attend both consistently outperform those who only attend one.
+
+The department has a dedicated career coordinator (not the general university career center) whose name is Maria Gomez — she's in the Tech Hub on Tuesdays and Thursdays. Unlike the general career center, she specifically knows which companies recruit State University CS students and has connections. Her office hours aren't listed on the main CS page; email cs-careers@stateuniversity.edu to book an appointment.
+
+For resume reviews: The peer advisors also do informal resume reviews during their walk-in hours. More useful than the automated review tools because they know what local recruiters actually want.
+
+LAB AND COMPUTING RESOURCES
+
+The CS labs (Tech Hub rooms 205, 207, 212) are open 24 hours during finals week and typically until midnight during the regular semester. The lab computers have all required software pre-installed. You do not need to install anything on your personal machine for CS 101, 201, or 301 — all can be completed remotely using the lab computers via SSH.
+
+The CS department also provides free GitHub Pro accounts to all declared CS majors — you have to request it through the student portal under "CS Department Resources." Most students don't know this and pay for it or go without private repos.
+
+MENTAL HEALTH AND SUPPORT
+
+CS has a high burnout rate, especially around week 10–12 of each semester when multiple major deadlines coincide. The CS peer mentors (different from peer advisors) run a weekly "decompress" session on Wednesdays at 7pm in the Tech Hub lounge — informal, no agenda, just a place to talk with other CS students. Attendance is usually 10–20 people and it's one of the least-advertised, most-useful things the department does.
+
+THE CS DISCORD
+
+The unofficial CS Discord server (not run by the department) has 1,200+ members and is the fastest way to get help with homework questions, find project partners, learn about which professors to take, and get real-time updates during registration. It's not linked from the official department page; ask any CS student for an invite link.

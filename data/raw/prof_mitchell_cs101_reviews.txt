@@ -1,0 +1,28 @@
+Professor Sarah Mitchell — CS 101: Introduction to Programming
+Source: Rate My Professors aggregated student reviews, State University
+
+Rating: 4.8/5 | 47 reviews
+
+REVIEW 1 (Spring 2024):
+Professor Mitchell is genuinely one of the best professors in the CS department. She has a gift for explaining abstract concepts in plain English before ever touching code. Her lectures always start with a real-world analogy — she explained recursion using Russian nesting dolls and it finally clicked for me. Attendance is absolutely worth it; she frequently gives hints about what's on the upcoming quiz during the last five minutes of class.
+
+REVIEW 2 (Fall 2023):
+Honestly, if you're worried about CS 101, take it with Mitchell. She has three office hours slots per week and will stay late if you're in the middle of working through a problem. Her exams are straightforward if you've done the homework — she tests the same patterns from assignments, just with different inputs. The homework takes 2–4 hours per week but you learn from every problem.
+
+REVIEW 3 (Spring 2023):
+Mitchell grades homework strictly — she deducts points for poor variable naming and missing comments, not just logic errors. This annoyed me at first but honestly made me a better programmer. She returns graded work within 5 business days and writes detailed feedback on every submission. Take her class if you want to actually learn programming fundamentals and not just pass.
+
+REVIEW 4 (Fall 2022):
+Her exams are closed-book but she provides a one-page reference sheet that she publishes in advance. The midterm covers loops, conditionals, and functions. The final is cumulative but weighted toward recursion and basic data structures. She offers practice exams from past semesters — use them, they're nearly identical in format to the real thing.
+
+REVIEW 5 (Spring 2024):
+The projects are the highlight of CS 101 with Mitchell. You build three small programs across the semester, and by the third one you're doing something you'd actually want to show in a portfolio. She also does "code review" days in class where she live-codes a common mistake from student submissions, anonymously. Super helpful for seeing what clean code actually looks like versus what students usually write.
+
+REVIEW 6 (Fall 2023):
+Her grading rubric is published before every assignment — no surprises. She holds exam review sessions the week before each test, and the TAs she picks are excellent. One TA, Marcus, basically taught half the class during lab sections. Mitchell herself responds to Piazza questions within 24 hours, even on weekends.
+
+TIPS FROM STUDENTS:
+- Start homework the day it's assigned. The difficulty spikes in week 6 when recursion begins.
+- Her "style points" on homework are real — 10% of each assignment is code quality, not just correctness.
+- The optional extra credit project at the end of the semester is worth doing even if you have an A — she uses it as a tiebreaker for borderline grades.
+- Sit in the front half of the lecture hall. Mitchell writes small on the whiteboard and doesn't always use slides.

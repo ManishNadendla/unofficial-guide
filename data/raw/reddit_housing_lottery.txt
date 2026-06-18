@@ -1,0 +1,42 @@
+Reddit r/StateUniversity — Thread: "Housing lottery tips and honest truth — what no one tells you"
+Posted by u/senior_survivor_2024 | 847 upvotes | 134 comments
+
+ORIGINAL POST:
+Since it's that time of year, here's what I wish someone told me before my first housing lottery. I've been through it three times now and watched enough friends get burned to write this guide.
+
+THE LOTTERY IS NOT RANDOM — it's tiered. Rising seniors get the earliest appointment windows, then rising juniors, then sophomores, then freshmen get what's left. Within each tier, the actual appointment window IS randomized. So your individual window within your class year is random, but you will never beat an upperclassman for a slot. Don't let anyone tell you the lottery is "fair" — it structurally favors seniority.
+
+YOUR LOTTERY WINDOW IS YOUR SLOT TIME — you can only select a room during your assigned window. If you don't log in exactly at your window time, someone else can take the room you wanted. The system does not give you extra time. Windows are usually 45 minutes. Set three alarms.
+
+WHAT ACTUALLY HAPPENS IF YOU MISS YOUR WINDOW: The system shows you available housing from the remaining pool when you log back in. Anything good will be gone. You are not locked out of housing — there will always be something, but your options narrow significantly.
+
+---
+
+TOP COMMENTS:
+
+u/RoommateFinder2024 (412 upvotes):
+The dirty secret about Maple Hall: the rooms on floors 2–4 are noticeably smaller than those on 5–8. The floor plan posted on the housing website shows the dimensions but doesn't call out this difference. If you're selecting in Maple, specifically choose floors 5 and above if you care about room size. I was on floor 3 freshman year and my desk didn't fit without going diagonal.
+
+u/StayOffCampus_Trust (389 upvotes):
+Honest take after living on campus twice: if you're a sophomore or junior with a late lottery window, start seriously considering off-campus options in parallel. The Birchwood complex on Elm St is 10 min walk, $680/month per room (utilities included), and has actual air conditioning unlike most dorms. Apply in March — they fill up fast. Several of my friends have lived there for 2+ years and love it.
+
+u/DormRealTalk (201 upvotes):
+The suite-style dorms (Redwood Hall and Aspen Hall) are worth it for the shared living room and kitchen access, but be aware: suite assignments are based on a group lottery. You and three friends all need to be in the same lottery tier (same class year) for the group selection to work. Mixed-year groups cannot apply for suites together. This is in the housing handbook but buried on page 23.
+
+u/LotteryVet3Years (178 upvotes):
+The single rooms in Carter Hall go first and go fast — usually within the first 20 minutes of the senior lottery window. If you want a single in Carter, you need a top-third lottery number in the senior window. I had appointment 847 out of 1,200 seniors and they were all gone when my window opened.
+
+u/HousingSystemBug (156 upvotes):
+Pro tip: the housing portal refreshes room availability every 90 seconds, not in real time. If a room shows available, it may already be taken by someone whose selection is processing. Always have 2–3 backup rooms selected in order of preference. I've had the "this room is no longer available" error during selection twice. It's devastating. Have backups ready.
+
+u/FreshmanWarning (134 upvotes):
+For incoming freshmen: you don't actually participate in the main lottery. Freshmen are assigned housing by the university — the lottery is for returning students. Your assignment comes via email in late July and you can request a room change (not guaranteed) until August 15. If you're assigned to East Campus cluster, that's the farthest from the CS building (about 18 min walk or 2 bus stops).
+
+SUMMARY OF KEY TIPS:
+1. The lottery is tiered by class year — not random across all students
+2. Set alarms for your exact appointment window
+3. In Maple Hall, choose floors 5+ for larger rooms
+4. Suite-style dorms require all group members to be the same class year
+5. Have 3 backup options ready — the portal doesn't show real-time availability
+6. Freshmen are assigned, not lottery participants
+7. Off-campus (Birchwood) is a viable option for sophomores/juniors with late windows

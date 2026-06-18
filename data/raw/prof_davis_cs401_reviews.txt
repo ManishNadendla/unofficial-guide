@@ -1,0 +1,29 @@
+Professor Robert Davis — CS 401: Operating Systems
+Source: Rate My Professors aggregated student reviews, State University
+
+Rating: 3.1/5 | 44 reviews
+
+REVIEW 1 (Spring 2024):
+Davis is a serious researcher who treats undergrads like grad students — which is both a compliment and a warning. His lectures assume you've read the chapter in advance and are ready to discuss, not just listen. If you show up unprepared, you will be lost. If you're prepared, his lectures are genuinely illuminating. He has been teaching OS since before Linux was widely adopted and brings that perspective.
+
+REVIEW 2 (Fall 2023):
+The programming projects in CS 401 are legendary for their difficulty. There are four of them: a shell implementation, a memory allocator, a file system, and a threading library. Each takes 20–40 hours if you've never done systems programming before. Start the moment they're assigned — the last week panic is real. The projects are done individually (no partners).
+
+REVIEW 3 (Spring 2023):
+His exams are worth 60% of your grade and are hard. Multiple choice, short answer, and a design question. He tests concepts from the reading that he doesn't explicitly cover in lecture — this is intentional. He believes students should synthesize across sources. If you only study lecture notes, you will miss 20–30% of exam content. Read the OS textbook (Silberschatz) carefully.
+
+REVIEW 4 (Fall 2023):
+Davis doesn't curve individual exams, but the final grade distribution is adjusted at the end of the semester. In recent years, the class GPA has been around 2.7–2.9. He counts late submissions as 0 with no exceptions, and his late policy is enforced by an automated system. Don't test this. Submit everything at least 2 hours early.
+
+REVIEW 5 (Spring 2024):
+Despite his reputation for rigor, Davis is approachable in office hours. He seems to genuinely enjoy one-on-one conversations about OS concepts. Go with specific questions — "I don't understand page tables" won't get you far but "Why does a TLB miss on a page table walk cause a second memory access?" will get you 20 minutes of his undivided attention.
+
+REVIEW 6 (Fall 2022):
+The shell project (Project 1) is a filter — half the students who struggle with it end up dropping the course by week 5. If you can't implement a basic shell with pipes and redirection in two weeks, Davis recommends taking CS 350 (Systems Programming) first as preparation. Most students who take his advice and do 350 first find CS 401 significantly more manageable.
+
+TIPS FROM STUDENTS:
+- Take CS 350 before CS 401 if offered — it's not required but students who do it perform significantly better.
+- Budget 20+ hours per project. The early projects seem simple but have hidden complexity in edge cases.
+- Read Silberschatz chapters corresponding to each lecture before class — Davis tests from the reading, not just slides.
+- Submit everything at least 2 hours early. His automated late policy has no exceptions.
+- Office hours are actually great — go with specific, detailed questions for the best experience.

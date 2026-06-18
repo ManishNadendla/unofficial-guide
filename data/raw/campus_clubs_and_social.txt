@@ -1,0 +1,51 @@
+State University Campus Life: CS Student Clubs and Social Scene
+Student-authored guide, compiled from Discord posts and forum threads, 2023–2024
+
+CS-ADJACENT CLUBS (Student Reviews)
+
+COMPETITIVE PROGRAMMING CLUB
+Meeting time: Tuesday evenings, 7pm, Tech Hub room 108
+Skill requirement: None — they explicitly welcome beginners
+What happens: First 15 minutes: announcements about upcoming competitions. Next 45 minutes: work through LeetCode-style problems in pairs or small groups. Last 15 minutes: solution review where someone presents their approach.
+Student reviews: "I joined as a freshman knowing only CS 101 material. By the end of the semester I could solve medium Leetcode problems confidently. The community is supportive, not competitive in a toxic way. Older members are genuinely patient with beginners." (Rating: 5/5)
+"Best use of Tuesday evenings I found in college. The problems directly overlap with technical interview practice. I landed my junior internship partly because of the skills I built here." (Rating: 5/5)
+
+WOMEN IN COMPUTING (WiC)
+Meeting time: Thursday evenings, 6:30pm, Student Union room 204
+Open to: All students, all genders — name reflects the organization's mission, not membership restriction
+Events: Industry speaker panels (3–4 per semester), resume workshop in October, networking dinner in February, and a spring hackathon. The October resume workshop is specifically targeted at students applying for summer internships — past attendees credit it with helping them get callbacks.
+Student reviews: "Even as someone who didn't think 'networking' applied to me as a sophomore, the industry panels were eye-opening. Speakers are State University alumni working at real companies and they give real advice, not polished corporate talking points." (Rating: 4.5/5)
+
+HACK CLUB
+Structure: Project-based, no regular meetings required
+How it works: Members post their projects in the Discord. Show up to monthly build nights (second Saturday of each month, 6pm, Tech Hub) or just work independently. Organize informal project collaborations. The main benefit is community and motivation to actually build things.
+Annual event: The 24-hour hackathon in April is the biggest CS student event of the year. 200+ attendees, prizes, company sponsors. Open to all skill levels, not just club members.
+Student reviews: "Hack Club gave me accountability to finish projects instead of abandoning them at the 70% mark. The Discord is active and people actually give feedback on each other's work." (Rating: 4/5)
+
+AI/ML RESEARCH GROUP
+Meeting time: Biweekly, Wednesdays 5pm, Tech Hub room 210
+Structure: Paper reading group + project team. The paper reading component covers one recent paper per session. The project team works on a semester-long applied project.
+Access: Nominally open to all but practical prerequisite is CS 301. Students without algorithms background struggle to follow the paper discussions.
+Student reviews: "If you've taken or are taking CS 420, this group will accelerate your learning faster than the course alone. The research focus means you're thinking about problems the class hasn't addressed yet." (Rating: 4.5/5)
+
+STUDYING SPOTS: STUDENT RANKINGS
+
+Top 5 study spots by student poll (n=340):
+
+1. Tech Hub 3rd Floor (open workspace): 24-hour access during finals. Fast WiFi. Close to CS labs. Can get crowded 8pm–midnight during exam weeks. Best time: early morning.
+
+2. Library West Wing (silent floor): True silent floor — people are generally respectful. Individual carrel desks. Requires reserving through the library website during finals week.
+
+3. Northside Commons after 8pm: Dining hall transitions to a less-crowded study space after the dinner rush. Tables are available, outlets along the walls, and the Late Night food menu runs 10–11pm.
+
+4. South Campus Cafe (non-peak hours): Good between 2pm–4pm when it's quiet. Closes at 9pm.
+
+5. Student Union building 2nd floor: Collaborative-friendly space. Good for group work. Whiteboards are available on request from the front desk.
+
+CAMPUS EVENTS WORTH KNOWING
+
+- CS Career Fair: October and February (different companies each time)
+- 24-hour Hackathon: April (Hack Club organized, register early — caps at 200 students)
+- CS Senior Showcase: End of April — capstone projects presented publicly, good networking with seniors
+- WiC Networking Dinner: February — one of the best networking events for CS students on campus
+- Tech Demo Day: December — student projects from CS 460 and CS 490 demonstrated to industry guests
